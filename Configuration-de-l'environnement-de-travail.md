@@ -187,4 +187,3 @@ npm -v
 11.17.0
 ```
 
-Pour WebStorm, une capture de la fenêtre **Help → About** montrant la version installée peut être ajoutée ici.
